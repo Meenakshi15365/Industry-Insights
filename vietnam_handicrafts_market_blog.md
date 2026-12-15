@@ -19,6 +19,47 @@ Handmade goods derive differentiation from craftsmanship, yet large internationa
 
 Basketry, decorative accessories and ceramics require different packaging and quality controls. A buyer may accept a higher factory price if damage rates and delivery uncertainty fall. Evaluate the total landed cost rather than optimising labour expense alone.
 
+
+## Which Participants Shape the Economics of Vietnam’s Handicrafts Supply Chain?
+
+The following selected participants illustrate different competitive capabilities and business models. They are not presented as a verified market-share ranking, and the strategic implications are analytical assessments rather than reported company results.
+
+### 1. Artisan workshops — Preserving craft differentiation
+
+Individual workshops provide specialist skills and product variation. Their economics depend on productive labour time, material availability and predictable orders. Standardisation should focus on functional specifications rather than eliminating characteristics valued by buyers.
+
+**Strategic takeaway:** Agree acceptable variation before commercial production.
+
+### 2. Export aggregators — Coordinating distributed production
+
+Aggregators can connect multiple workshops to larger customers. Their value depends on order coordination, quality assurance and reliable shipping. Poor visibility into workshop capacity can create delayed or incomplete deliveries.
+
+**Strategic takeaway:** Measure fulfilment reliability across the production network.
+
+### 3. Design studios — Product development and sampling
+
+Design-led suppliers can adapt products to customer collections, dimensions and materials. Development expense is only recovered when approved samples become viable commercial orders. Track sample revisions and the cost of prototypes against realised demand.
+
+**Strategic takeaway:** Improve sample-to-order conversion and design documentation.
+
+### 4. International importers — Landed-cost competitiveness
+
+Importers evaluate factory prices alongside freight, inspection, duties and expected damage. The supplier with the cheapest quotation may not deliver the lowest landed cost. Consistency and reorder capability can be important sources of value.
+
+**Strategic takeaway:** Benchmark total delivered cost rather than factory price alone.
+
+### 5. Packaging and logistics partners — Reducing shipment losses
+
+Handicrafts can be vulnerable to damage and may occupy significant freight volume relative to weight. Packaging design, consolidation and careful handling can improve delivery economics, provided the product remains adequately protected.
+
+**Strategic takeaway:** Track damage rates and freight utilisation by product family.
+
+**For businesses evaluating export destinations, buyer requirements and production network economics, [stress-test your growth assumptions with Ken Research](https://www.kenresearch.com/book-a-discovery-call?utm_source=blog&utm_medium=referral&utm_campaign=Meenakshi).**
+
+## Why Export-Linked Revenue Should Not Be Confused With Customs Trade Value
+
+Applying the modelled export-linked shares to the market estimates produces approximately USD 4.12 billion in 2025 and USD 7.06 billion in 2031. These calculated amounts describe the report's revenue model, not official customs exports. They should not be combined with customs statistics without reconciling scope and valuation. For an exporter, the relevant opportunity is narrower still: the buyer segments, destinations and product categories that the business can serve at a competitive landed cost. Customer concentration and order seasonality can materially affect working capital even when annual revenue rises.
+
 ## From craft villages to dependable supply networks
 
 Aggregation can help small producers serve larger orders without stripping away the identity of individual workshops. Shared inspection, material sourcing and export documentation can reduce duplicated overhead.
@@ -41,15 +82,15 @@ The objective is not to eliminate every variation. Buyers may value natural diff
 
 ## Where should exporters develop stronger capabilities?
 
-### Design development and sampling
+**Design development and sampling**
 
 An importer may need a product adapted to its collection, packaging or price point. Rapid, reliable sampling can shorten the purchasing decision. Record sample approval changes so production workshops receive the same specifications.
 
-### Digital wholesale discovery
+**Digital wholesale discovery**
 
 A digital catalogue can improve access to buyers, but wholesale conversion depends on capacity visibility, minimum order quantities and credible shipping schedules. The **[Vietnam Live Commerce Market](https://www.kenresearch.com/vietnam-live-commerce-market?utm_source=blog&utm_medium=referral&utm_campaign=Meenakshi)** offers context for domestic consumer discovery; livestream retail economics should not be confused with wholesale export economics.
 
-### Customer and destination diversification
+**Customer and destination diversification**
 
 Avoid assuming every new destination has equal commercial potential. Test buyer concentration, tariff exposure, freight economics and product compliance. A market with strong aggregate demand may still be unsuitable for a specific product or production network.
 

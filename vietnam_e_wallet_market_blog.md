@@ -19,6 +19,47 @@ A wallet becomes useful when customers can pay reliably at frequently visited me
 
 Interoperable QR payments can reduce acceptance friction, but differentiation then depends on settlement reliability, reconciliation tools and customer support. A merchant with several payment options will favour the one that offers dependable service at a competitive total cost.
 
+
+## How Are Payment Providers Differentiating Their Merchant Propositions?
+
+The following selected participants illustrate different competitive capabilities and business models. They are not presented as a verified market-share ranking, and the strategic implications are analytical assessments rather than reported company results.
+
+### 1. MoMo — Consumer and merchant services
+
+A broad consumer-facing wallet can connect frequent payment occasions with additional services. Its commercial assessment should distinguish recurring engagement from incentive-driven registrations. Merchant-side integration and the ability to resolve disputed payments are important operating dimensions.
+
+**Strategic takeaway:** Track frequency and net contribution by customer cohort.
+
+### 2. ZaloPay — Payments within a digital ecosystem
+
+A wallet associated with a communication ecosystem has a different route to customer discovery than a standalone merchant payment terminal. The commercial question is whether that access produces repeat payments at a sustainable acquisition cost.
+
+**Strategic takeaway:** Evaluate actual payment conversion rather than the audience size of the wider ecosystem.
+
+### 3. ShopeePay — Commerce-linked payment adoption
+
+A commerce-linked wallet can benefit from checkout integration, but payments initiated on a marketplace should be distinguished from transactions outside that marketplace. Incentives can increase usage without establishing durable preference.
+
+**Strategic takeaway:** Separate marketplace-dependent volume from independent merchant activity.
+
+### 4. Banks and QR networks — Interoperable acceptance
+
+Banking applications and shared payment infrastructure are competing or complementary routes to merchant acceptance. Interoperability can reduce friction for customers while making exclusivity less useful to a merchant.
+
+**Strategic takeaway:** Compare settlement reliability, integration expense and customer convenience.
+
+### 5. Payment technology providers — Operational integration
+
+Merchants need more than a successful customer transaction. They must reconcile receipts, refunds and settlement records with accounting and inventory systems. Technology suppliers can address that administrative burden.
+
+**Strategic takeaway:** Measure reconciliation time, error rates and integration maintenance costs.
+
+**For businesses evaluating merchant acceptance, customer engagement and payment monetisation, [stress-test your growth assumptions with Ken Research](https://www.kenresearch.com/book-a-discovery-call?utm_source=blog&utm_medium=referral&utm_campaign=Meenakshi).**
+
+## Why Transaction Size Matters Alongside Frequency
+
+The report's transaction-value and count estimates imply a blended transaction value of approximately USD 6.20 in 2025 and USD 6.93 in 2031. The ratio is a model-derived average, not a price or fee. Payment providers should segment their economics by transaction size because servicing costs and revenue structures may differ between a small everyday payment and a larger purchase. An apparently attractive high-volume merchant category could have weak margins if servicing and promotional costs exceed the fees earned. Equally, a low-frequency merchant may be valuable when its integration creates durable demand. Evaluate both activity and contribution rather than setting a uniform transaction target.
+
 ## Where can wallet providers earn sustainable revenue?
 
 Merchant tools, payment integration and permitted financial-service partnerships can deepen commercial relationships. Each revenue stream requires separate analysis of compliance, acquisition expense and risk-adjusted margin.
@@ -41,15 +82,15 @@ Providers serving larger businesses should test accounting integration, settleme
 
 ## Where do sustainable wallet economics emerge?
 
-### Transaction frequency
+**Transaction frequency**
 
 Using the report's account and transaction estimates gives approximately 138 annual transactions per active account in 2025 and 161 in 2031. The result is a blended modelled ratio, not an estimate of an individual customer's behaviour. Providers should examine frequency by cohort to distinguish genuine engagement from short-lived promotional activity.
 
-### Embedded merchant services
+**Embedded merchant services**
 
 Invoicing, reconciliation and permitted financial-service partnerships may generate revenue beyond payment processing. Keep these business cases separate and account for compliance, partner economics and servicing costs.
 
-### Fraud and dispute management
+**Fraud and dispute management**
 
 Fraud losses, erroneous declines and slow dispute resolution can undermine trust. Track legitimate payment completion alongside loss rates, and invest in controls proportionate to the risk. Do not treat declining more transactions as evidence of better overall performance.
 
