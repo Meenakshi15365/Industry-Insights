@@ -73,7 +73,7 @@ For business leaders, the next investment cycle should be evaluated through cust
 
 ## Conclusion
 
-The key competitive advantage is credible evidence of additional commercial value, not merely larger attributed sales figures.
+Vietnam’s Digital Advertising and Retail Media Market is positioned for expansion as brands and retailers explore advertising opportunities closer to the point of purchase. The commercial value of this shift will depend on whether campaigns generate incremental sales rather than simply attributing existing demand to paid media. Advertisers must evaluate promotional expenditure, platform fees and merchandise contribution alongside conventional return-on-ad-spend metrics. Retailers can strengthen their media propositions through transparent measurement, appropriate data governance and credible reporting. Businesses that demonstrate measurable incremental profitability will be better positioned to build recurring advertising relationships and capture sustainable market growth.
 
 Explore the **[Vietnam Digital Advertising and Retail Media Market strategic outlook](https://www.kenresearch.com/vietnam-digital-advertising-and-retail-media-market?utm_source=blog&utm_medium=referral&utm_campaign=Meenakshi)** for market segmentation, competitive positioning and demand forecasts.
 
