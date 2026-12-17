@@ -21,7 +21,17 @@ The **[Vietnam Digital Advertising and Retail Media Market detailed market outlo
 
 A retailer selling advertising inventory has two distinct profit pools: merchandise contribution and media revenue. A campaign that shifts purchases between brands may be attractive for the media business but not necessarily increase total category contribution. Commercial teams should define whether the objective is retailer profit, advertiser incremental sales or both before selecting measurement metrics.
 
-If an advertiser spends USD 10,000 and receives USD 50,000 in attributed sales, reported ROAS is 5x. If a suitable experiment indicates only USD 20,000 in incremental sales, incremental ROAS is 2x. At 30% merchandise contribution before advertising, those incremental sales generate USD 6,000, below the advertising expense. This hypothetical example shows why attributed revenue and incremental profit must be distinguished.
+### Illustrative commercial calculation
+
+In an illustrative campaign, USD 10,000 advertising expenditure generates USD 50,000 in attributed sales, giving a platform-reported return on advertising spend of 5x. If an appropriate controlled test indicates that only USD 20,000 of those sales were incremental, incremental ROAS is 2x. At a 30% merchandise contribution rate, incremental sales generate USD 6,000 before media expense, leaving a USD 4,000 loss after advertising. Break-even incremental sales would be approximately USD 33,333, or 3.33x incremental ROAS, under these assumptions. This example is not a Vietnamese advertising benchmark; it illustrates why commercial measurement must distinguish attribution from causation.
+
+The calculation highlights several commercial challenges that warrant separate assessment:
+
+- **Attribution duplication:** Multiple platforms may claim the same purchase. Deduplicated reporting and consistent measurement windows are necessary for budget comparisons.
+
+- **Promotion-driven revenue:** Discounts can increase attributed order values while reducing merchandise contribution. Measure net sales after returns and promotional costs.
+
+- **Privacy and data quality:** Transaction information requires suitable governance and permissions. Inconsistent product and customer records can undermine measurement reliability.
 
 ## Competitive Landscape and Strategic Positioning
 
@@ -37,17 +47,13 @@ The competitive landscape includes the following selected businesses and partici
 
 ## Key Growth Opportunities: Incrementality, platform measurement and retailer monetisation
 
-**Closed-loop measurement**
+The strongest opportunities in this market depend on the following developments. Their commercial importance varies by customer segment and operating model.
 
-Use appropriate controlled tests and deduplicated reporting.
+- **Closed-loop retail measurement:** Transaction-linked advertising can connect exposure with purchases, but observed conversions may include customers who would have bought anyway. Advertisers need suitable comparison groups and clear attribution definitions.
 
-**Commerce-linked video**
+- **Commerce-linked video:** Creator content and marketplace discovery can influence buying decisions close to checkout. Evaluate commissions, promotional subsidies and fulfilled sales to understand the actual commercial return.
 
-Compare creator commissions, discounts and fulfilment costs with additional delivered sales.
-
-**Retailer advertising products**
-
-Design advertiser reporting around clear measurement definitions and appropriate data permissions.
+- **Retailer-owned advertising inventory:** Retailers can monetise product discovery through sponsored placements where appropriate data permissions exist. Sustainable advertiser demand depends on transparent reporting and evidence of incremental value.
 
 The **[Vietnam Live Commerce Market](https://www.kenresearch.com/vietnam-live-commerce-market?utm_source=blog&utm_medium=referral&utm_campaign=Meenakshi)** offers additional market context. Its scope and geography should be considered separately rather than combined with the primary forecast.
 
@@ -55,7 +61,13 @@ The **[Vietnam Live Commerce Market](https://www.kenresearch.com/vietnam-live-co
 
 ## Strategic Implications for Business Leaders
 
-Before committing resources, assess incremental ROAS, customer acquisition, repeat purchase and advertising yield. Establish a baseline for the specific business, compare realistic alternatives and identify which assumptions need direct customer validation. A national or regional forecast cannot establish the obtainable revenue of an individual company. Procurement, operating expenses and capital commitments should be evaluated against the same demand scenario.
+For business leaders, the next investment cycle should be evaluated through customer demand, operating contribution and execution capability. The following priorities provide a practical basis for evaluating growth initiatives:
+
+- **Incrementality services:** Develop measurement products that help advertisers evaluate genuinely additional sales. Transparent test design can support recurring budgets.
+
+- **Category-specific media products:** Tailor placements and reporting to different purchase cycles, such as frequent household purchases versus considered durable goods.
+
+- **Retailer and brand partnerships:** Agree on objectives, reporting definitions and commercial incentives before expanding media inventory. Assess the combined effect on retailer and advertiser economics.
 
 **[Discuss the commercial feasibility of your next investment with an industry specialist](https://www.kenresearch.com/talk-to-us?utm_source=blog&utm_medium=referral&utm_campaign=Meenakshi).**
 
